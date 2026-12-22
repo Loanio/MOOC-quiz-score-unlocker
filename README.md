@@ -7,5 +7,4 @@
 
 登录中国大学 MOOC，打开测验成绩页面。
 如果不显示，就刷新页面，脚本会自动读取并显示成绩与答案解析。
-题目解析功能代码参考了[这个脚本]([https://example.com/demo.user.js](https://greasyfork.org/zh-CN/scripts/400158-%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6mooc%E6%8F%90%E5%89%8D%E8%8E%B7%E5%8F%96%E6%B5%8B%E9%AA%8C%E8%A7%A3%E6%9E%90
-)) 
+题目解析功能代码参考了[这个脚本]([https://example.com/demo.user.js](https://greasyfork.org/zh-CN/scripts/400158-%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6mooc%E6%8F%90%E5%89%8D%E8%8E%B7%E5%8F%96%E6%B5%8B%E9%AA%8C%E8%A7%A3%E6%9E%90)) 
