@@ -1,7 +1,7 @@
 ## 中国大学MOOC测验成绩提前显示
 完成慕课的测试作业和考试后，可以立即查看成绩，无需充值会员。测试题可看解析。
 
-[安装油猴脚本](https://update.greasyfork.org/scripts/612423/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC%E6%B5%8B%E9%AA%8C%E6%88%90%E7%BB%A9%E6%8F%90%E5%89%8D%E6%98%BE%E7%A4%BA.user.js)
+[点击安装油猴脚本](https://update.greasyfork.org/scripts/612423/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC%E6%B5%8B%E9%AA%8C%E6%88%90%E7%BB%A9%E6%8F%90%E5%89%8D%E6%98%BE%E7%A4%BA.user.js)
 
 # 脚本使用说明
 
